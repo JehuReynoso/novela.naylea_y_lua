@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "077b031c40ba008a",
+    "type": "split",
+    "children": [
+      {
+        "id": "186f10fb3bb4e03e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fcdccf2eb4f780f4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Capitulos/Capítulo 18: El acto de amor.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Capítulo 18: El acto de amor"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f5696a96f7b11670",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "a6c66816330ed8be",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Explorador de archivos"
+        }
+      },
+      {
+        "id": "adcd607d06ff35a1",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Buscar"
+        }
+      },
+      {
+        "id": "6218cf61aec9a10a",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Etiquetas"
+        }
+      },
+      {
+        "id": "28bb7d8ae8835876",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "Todas las propiedades"
+        }
+      },
+      {
+        "id": "201cb8d805872725",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Marcadores"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "fc67c4b079d02df2",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "8d026f0849e9d68c",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Capitulos/Capítulo 18: El acto de amor.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Enlaces entrantes"
+        }
+      },
+      {
+        "id": "fda81399d011f732",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Capitulos/Capítulo 1: El invierno que llegó antes.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Enlaces salientes"
+        }
+      },
+      {
+        "id": "377bebd155451254",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Capitulos/Capítulo 1: El invierno que llegó antes.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Esquema"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "fcdccf2eb4f780f4",
+  "lastOpenFiles": [
+    "Capitulos/Capítulo 17: El último piso.md",
+    "Capitulos/Capítulo 16: El susurro final y la caída de Naylea.md",
+    "Capitulos/Capítulo 15: El precio de Mila.md",
+    "Capitulos/Capítulo 14: Los susurros que conocen tu nombre.md",
+    "Capitulos/Capítulo 13: Las estatuas.md",
+    "Capitulos/Nota del autor.md",
+    "Capitulos/Capítulo 12: La advertencia.md",
+    "Capitulos/Capítulo 11: Lo que el calor recuerda.md",
+    "Capitulos/Capítulo 10: El peso del camino.md",
+    "Capitulos/Capítulo 9: El bosque que observa.md",
+    "Capitulos/Capítulo 8: Lo que Naylea decide.md",
+    "Capitulos/Capítulo 7: Las voces en el viento.md",
+    "Capitulos/Capítulo 6: La casa vacía.md",
+    "Capitulos/Capítulo 2: La promesa del padre.md",
+    "se escapo.md",
+    "Capitulos/Capítulo 5: La última mirada de su madre.md",
+    "Capitulos/Capítulo 4: La espera que duele.md",
+    "Capitulos/Capítulo 3: El mapa y la ambición.md",
+    "Capitulos/Capítulo 1: El invierno que llegó antes.md",
+    "Ideas/Instrucciones.md",
+    "Ideas/ANALISIS_NOVELA.md",
+    "Ideas",
+    "Capitulos/Capítulo 18: El acto de amor.md",
+    "Capitulos/Capítulo 19: Lo que se rompe.md",
+    "Capitulos/Capítulo 20: El camino a casa.md",
+    "Capitulos/Epílogo: Lo que queda.md",
+    "Capitulos/Capítulo 21: La puerta.md",
+    "Capitulos"
+  ]
+}
