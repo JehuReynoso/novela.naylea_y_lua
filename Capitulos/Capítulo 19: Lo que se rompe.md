@@ -88,9 +88,9 @@ Su madre estaba de pie.
 
 Su padre todavía de rodillas, con las manos apoyadas en el suelo, con la cabeza ligeramente inclinada hacia abajo, en ese proceso de volver a habitar su propio cuerpo que requería más tiempo de lo que parecería razonable desde afuera.
 
-Arihza los vio primero.
+Arihza las vio primero.
 
-O quizás los sintió, de la misma manera en que siempre había sabido dónde estaban en la casa aunque no los viera, con ese radar específico de las madres que no se apaga aunque el tiempo pase y las circunstancias cambien.
+O quizás las sintió, de la misma manera en que siempre había sabido dónde estaban en la casa aunque no las viera, con ese radar específico de las madres que no se apaga aunque el tiempo pase y las circunstancias cambien.
 
 Se quedó completamente quieta.
 
@@ -98,7 +98,7 @@ Los ojos fueron primero a Lua: los recorrieron entera, de arriba abajo, con esa 
 
 Arihza no dijo nada.
 
-No por falta de palabras. Había palabras, las había tenido guardadas desde el primer día, desde la noche en que cerró la puerta de una casa vacía con dos hijas dentro y eligió seguir. Pero en ese instante, en ese corredor con la piedra quebrándose alrededor y el sonido de algo muy viejo terminando de deshacerse, todas esas palabras se presentaron al mismo tiempo y se anularon unas a otras, porque ninguna alcanzaba, porque la suma de todo lo que había pasado era mayor que cualquier frase que pudiera construir con ellas.
+No por falta de palabras. Había palabras, las había tenido guardadas desde el primer día, desde la mañana en que cerró la puerta de una casa vacía con dos hijas dentro y eligió seguir. Pero en ese instante, en ese corredor con la piedra quebrándose alrededor y el sonido de algo muy viejo terminando de deshacerse, todas esas palabras se presentaron al mismo tiempo y se anularon unas a otras, porque ninguna alcanzaba, porque la suma de todo lo que había pasado era mayor que cualquier frase que pudiera construir con ellas.
 
 Así que lo que hizo Arihza fue lo único que podía hacer: dio un paso.
 
