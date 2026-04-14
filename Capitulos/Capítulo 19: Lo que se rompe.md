@@ -90,95 +90,109 @@ Su padre todavía de rodillas, con las manos apoyadas en el suelo, con la cabeza
 
 Arihza las vio primero.
 
-O quizás las sintió, de la misma manera en que siempre había sabido dónde estaban en la casa aunque no las viera, con ese radar específico de las madres que no se apaga aunque el tiempo pase y las circunstancias cambien.
+No fue un reconocimiento gradual, no fue el proceso de mirar y luego mirar mejor y luego entender. Fue inmediato, absoluto, del tipo que no necesita procesarse porque el cuerpo ya sabe antes de que la mente llegue. Lo supo en la manera en que se le fue el aire: como si los pulmones hubieran estado esperando ese permiso específico y ahora que había llegado no supieran cómo recibirlo.
 
 Se quedó completamente quieta.
 
-Los ojos fueron primero a Lua: los recorrieron entera, de arriba abajo, con esa velocidad específica de alguien que está verificando que algo está completo, que está contando sin contar, buscando lo que podría faltar. Luego fueron a Naylea. Y ahí se detuvieron. Más tiempo. Con una calma que costaba, que era la clase de calma que se construye encima de algo que no es calma en absoluto pero que no puede permitirse no serlo.
+Naylea lo vio en ella antes de que su madre dijera nada, antes de que se moviera: la quietud de alguien que está conteniendo algo demasiado grande para soltarlo de golpe. Los ojos de Arihza fueron primero a Lua — las recorrieron entera, de las botas al gorro azul de punto, con esa velocidad específica de alguien que cuenta sin contar, que verifica que todo está donde debe estar, que busca lo que podría faltar. Luego fueron a Naylea.
 
-Arihza no dijo nada.
+Y ahí se detuvieron.
 
-No por falta de palabras. Había palabras, las había tenido guardadas desde el primer día, desde la mañana en que cerró la puerta de una casa vacía con dos hijas dentro y eligió seguir. Pero en ese instante, en ese corredor con la piedra quebrándose alrededor y el sonido de algo muy viejo terminando de deshacerse, todas esas palabras se presentaron al mismo tiempo y se anularon unas a otras, porque ninguna alcanzaba, porque la suma de todo lo que había pasado era mayor que cualquier frase que pudiera construir con ellas.
+Naylea había visto esa mirada antes, en otros contextos, en los momentos en que su madre veía algo que le costaba nombrar. Pero nunca con esa intensidad. Nunca con ese peso particular de alguien que lleva días imaginando una cara y de pronto la tiene delante y descubre que la imaginación no alcanzaba, que la realidad de esa cara es más de lo que la memoria podía contener.
 
-Así que lo que hizo Arihza fue lo único que podía hacer: dio un paso.
+Los labios de Arihza se movieron.
 
-Solo uno. Y luego otro.
+Sin sonido. Una sola vez. Como si hubiera intentado decir algo y el aire no hubiera respondido.
 
-Y abrió los brazos antes de llegar, como si el gesto no pudiera esperar a que la distancia se cubriera.
+El padre levantó la vista desde el suelo. Vio a su mujer primero, esa quietud en ella que conocía de toda una vida, y siguió la línea de su mirada hasta el corredor.
 
-Naylea se detuvo a tres metros de ella.
+Y entonces las vio él también.
 
-Lua se detuvo a su lado.
+Se quedó con las manos apoyadas en la piedra, con las rodillas todavía en el suelo, sin moverse — no porque no pudiera sino porque el cuerpo a veces necesita un segundo para creer lo que los ojos ya saben.
 
-Y las cuatro personas se miraron en el corredor del quinto nivel del palacio que se estaba deshaciendo a su alrededor, con el sonido de la piedra quebrándose como fondo constante, con personas de distintas épocas volviendo a ser personas a su alrededor, con el frío profundo del palacio cediendo muy levemente, apenas, lo suficiente para que el aire fuera respirable de una manera diferente a como lo había sido hasta ahora.
+Nadie en ese corredor dijo nada.
 
-Nadie dijo nada.
+La piedra se quebraba a su alrededor con ese sonido constante y múltiple. Personas de otras épocas volvían a ser personas a su alrededor, confundidas y desorientadas. El frío del palacio cedía muy levemente, apenas, como si algo que había estado apretando durante mucho tiempo acabara de aflojar un poco la mano.
 
-No porque no hubiera nada que decir. Sino porque todo lo que podía decirse era demasiado grande para caber en palabras, y las palabras habrían sido una reducción de lo que estaba ocurriendo en ese corredor, una manera de hacerlo más pequeño para que cupiera en el lenguaje, y lo que estaba ocurriendo no merecía ser hecho más pequeño.
+Y en ese espacio — en ese corredor, en ese silencio que no era ausencia de sonido sino presencia de algo demasiado grande para el ruido — cuatro personas se miraron.
 
-Fue el padre quien habló primero.
+Fue Arihza quien se movió primero.
 
-Seguía de rodillas. Levantó la vista hacia las dos, primero hacia Naylea, luego hacia Lua, luego hacia Naylea otra vez.
+No con urgencia, no corriendo: con esa clase de movimiento que hacen las personas cuando saben exactamente a dónde van y cada paso es completamente deliberado. Abrió los brazos antes de llegar, mucho antes, como si el gesto no pudiera esperar a que la distancia se cubriera.
 
-Y Naylea lo vio.
+Lua no se movió todavía.
 
-Vio exactamente lo que había en la mirada de su padre: no solo el reconocimiento de sus caras, no solo el alivio de encontrarlas enteras. Había algo más, algo que su padre estaba procesando en tiempo real y que ella podía leer porque llevaba diez años aprendiendo a leer esa cara. Era la mirada de alguien que ve a una persona conocida y descubre que ha cambiado de maneras que no esperaba, que la persona que tiene delante es y no es la que dejó. Con Lua quizás era más difícil de ver, porque Lua tenía cinco años y el cambio de Lua había sido de crecer. Pero en Naylea, en sus ojos, en la manera en que estaba de pie en ese corredor, en la quietud que traía, había algo que no había estado cuando él se fue y que él estaba viendo ahora por primera vez.
+Se quedó parada con Mila apretada contra el pecho, mirando a su madre acercarse, con esa manera suya de recibir las cosas importantes: quieta, con todos los sentidos abiertos, sin perderse ningún detalle.
+
+Y cuando Arihza llegó hasta ella y se arrodilló en la piedra del corredor para quedar a su altura, Lua hizo algo que Naylea no esperaba: no se lanzó al abrazo de inmediato. Puso una mano en la mejilla de su madre. Solo eso. Una mano pequeña en la mejilla, con esa seriedad suya de cuando hacía las cosas que importaban de verdad, mirándola de cerca como si necesitara verificar que era real de la misma manera en que había verificado la hierba del jardín con las palmas abiertas.
+
+Arihza cerró los ojos.
+
+Bajo la mano de Lua, la mandíbula de su madre tembló una vez.
+
+Solo una.
+
+—Hola, mami —dijo Lua.
+
+Y entonces sí se lanzó.
+
+Arihza la recibió con todo el cuerpo, los brazos cerrándose alrededor de ella con esa fuerza que no tiene nada de delicado porque el amor cuando vuelve no sabe ser delicado, y Lua metió la nariz en el cuello de su madre y se aferró al abrigo con los dos puños y Mila quedó apretada entre las dos porque Mila iba donde Lua iba y había ido hasta aquí también y merecía estar en este abrazo igual que todas las demás.
+
+Naylea no podía oír lo que su madre le susurraba a Lua.
+
+No hacía falta. Lo veía en la manera en que Arihza la sostenía, con los ojos cerrados y la cara enterrada en el pelo de Lua, balanceándose levemente como se balancea alguien que está volviendo a encontrar su centro de gravedad después de haberlo perdido.
+
+El padre se levantó.
+
+Le costó — el cuerpo todavía encontrando su propio peso, todavía aprendiendo de vuelta lo que era habitar un cuerpo en lugar de ser detenido por uno. Cuando estuvo de pie miró a Naylea durante un momento largo.
+
+Naylea lo miró de vuelta.
+
+Vio exactamente lo que había en su cara: no solo el alivio de encontrarlas enteras. Había algo más, algo que su padre estaba procesando en tiempo real y que ella podía leer porque llevaba diez años aprendiendo a leer esa cara. Era la mirada de alguien que ve a una persona conocida y descubre que ha cambiado de maneras que no esperaba. Con Lua era difícil de ver, porque Lua tenía cinco años y el cambio de Lua era el de crecer. Pero en Naylea — en sus ojos, en la manera en que estaba de pie en ese corredor, en la quietud que traía — había algo que no había estado cuando él se fue y que él estaba viendo ahora por primera vez.
 
 Naylea no bajó la vista.
 
 Lo dejó mirar.
 
-Era lo menos que podía darle: el tiempo de entender lo que había pasado en los días en que él no había estado.
+Era lo menos que podía darle.
 
-—Volveré antes del primer hielo —dijo.
+—Volveré antes del primer hielo —dijo él.
 
-No como promesa. No con la urgencia de aquel amanecer en la puerta de la casa con la mochila al hombro. Lo dijo despacio, con la voz de alguien que está reconociendo algo, que está entendiendo en voz alta algo que acaba de entender.
+No como promesa. No con la urgencia de aquel amanecer en la puerta de la casa. Lo dijo despacio, con la voz de alguien que acaba de entender algo en voz alta. Que la promesa que había hecho se cumplió. No porque él hubiera vuelto. Sino porque ellas habían llegado.
 
-Que la promesa que había hecho se cumplió.
-
-No porque él hubiera vuelto.
-
-Sino porque ellas habían llegado.
-
-Lua lo miró.
+Lua levantó la cara del cuello de su madre lo suficiente para mirarlo.
 
 —Tardaste mucho —dijo.
 
-Y en esas dos palabras, en esa frase completamente directa y completamente de Lua, sin reproche pero sin suavizar nada, algo en el corredor cambió. Como cuando la tensión de una cuerda muy tensa encuentra de pronto el punto donde puede aflojarse sin romperse.
+Y en esas dos palabras — completamente directas, sin reproche pero sin suavizar nada, completamente de Lua — algo en el corredor cambió. Como cuando la tensión de una cuerda muy tensa encuentra de pronto el punto donde puede aflojarse sin romperse.
 
 El padre sonrió.
 
-Una sonrisa que Naylea reconoció aunque hacía semanas que no la veía: la sonrisa real de su papá, no la sonrisa de despedida disfrazada de fortaleza sino la otra, la que aparecía en las noches ordinarias y en los desayunos de los domingos y en todos los momentos que no eran especiales y que por eso mismo eran los que más importaban.
+La sonrisa real. No la sonrisa de despedida disfrazada de fortaleza. La otra: la que aparecía en las noches ordinarias y en los desayunos de los domingos y en los momentos que no eran especiales y que por eso mismo eran los que más importaban. Hacía semanas que Naylea no la veía y el efecto fue inmediato, físico, como cuando después de mucho frío entra el calor y el cuerpo no sabe si reírse o llorar porque las dos cosas son la misma cosa.
 
-Se levantó.
-
-Y abrió los brazos.
-
-Lua no corrió de inmediato.
-
-Se detuvo un segundo antes, con esa quietud que a veces la poseía en los momentos más inesperados, y miró a su padre directamente.
+Lua se separó un poco de su madre, lo suficiente para mirar a su padre de frente.
 
 —Encontré la flor —dijo. Solo eso. Con esa calma suya de quien entrega algo que estuvo guardando durante mucho tiempo.
 
 El padre no respondió con palabras.
 
-Solo la miró. Y ese silencio lo decía todo: que la había escuchado, que lo recordaba, que la promesa que había hecho aquella tarde en la cocina —esa flor que nunca muere aunque todo lo demás muera— había llegado hasta aquí de alguna manera que no podía explicarse.
+Solo la miró. Y en ese silencio estaba todo: que la había escuchado, que lo recordaba, que la promesa que había hecho en la cocina una tarde — esa flor que nunca muere aunque todo lo demás muera — había llegado hasta aquí de alguna manera que no podía explicarse y que no necesitaba explicarse.
 
-Lua fue la primera.
+Se agachó. La tomó de las axilas y la levantó contra su pecho con ese gesto de toda la vida, ese gesto que había hecho miles de veces en los cinco años de Lua y que ahora tenía un peso completamente diferente porque había creído que no iba a volver a hacerlo.
 
-Por supuesto que fue la primera: así era Lua, sin calcular, sin medir la distancia, simplemente cerrándola porque la distancia entre ella y las personas que amaba era siempre demasiada y siempre necesitaba cubrirla de inmediato.
+Lua se acomodó en su hombro. Pasó un brazo por detrás de su cuello.
 
-Su madre la recibió antes de que llegara a su padre, porque Arihza se había movido también, y Lua terminó en el centro de un abrazo que la contenía completamente, con su madre de un lado y su padre del otro y Mila apretada entre todos porque Mila iba donde Lua iba.
+—Pesas más —dijo su padre, con la voz ligeramente rota en algún borde.
 
-Naylea se quedó de pie un momento más.
+—Caminé mucho —dijo Lua.
 
-Mirando.
+Arihza se levantó del suelo. Puso una mano en la espalda de su marido, en ese lugar exacto donde siempre la ponía. Y con el otro brazo extendido miró a Naylea.
 
-No por indecisión. Por necesidad de guardar ese instante exacto: su hermana de cinco años en los brazos de sus padres en el quinto nivel de un palacio que se estaba deshaciendo, con Mila entre todos y el sonido de la piedra quebrándose alrededor y el olor a tierra mojada que llegaba desde el nivel de arriba como una promesa de lo que había afuera.
+Naylea se quedó de pie un segundo más.
 
-Luego su padre extendió un brazo hacia ella.
+No por indecisión. Por necesidad de guardar ese instante: su hermana de cinco años en el brazo de su padre, su madre con el brazo extendido hacia ella, el sonido de la piedra quebrándose alrededor, el olor a tierra mojada filtrándose desde arriba como una promesa.
 
-Y Naylea cubrió la distancia.
+Cubrió la distancia.
 
 ---
 
