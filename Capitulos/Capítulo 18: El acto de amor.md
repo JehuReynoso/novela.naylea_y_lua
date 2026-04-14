@@ -49,7 +49,7 @@ Era un argumento razonable.
 
 Lua lo escuchó.
 
-Y bajó el cuarto escalón de espaldas porque tenía cinco años y a los cinco años el amor no tiene cláusulas de salida, no mide el costo antes de darlo, no guarda una parte en reserva para el momento en que necesites recuperarte de perder. A los cinco años amas con todo lo que tienes porque todavía no has aprendido que puedes perder lo que amas, y ese amor que no ha aprendido a protegerse a sí mismo es exactamente lo que el palacio no había visto nunca en todos los siglos que llevaba tomando a las personas que llegaban hasta aquí.
+Y bajó el cuarto escalón de espaldas.
 
 Cuarto escalón.
 
@@ -111,11 +111,10 @@ Y no lo encontró.
 
 No porque Lua lo resistiera. No porque lo bloqueara con ningún esfuerzo. Sino porque para ella no existía esa distancia que buscar. No había una Naylea-de-antes y una Naylea-de-ahora. Había Naylea: la que le partía el pan, la que la cargaba en la espalda, la que apretaba su mano, la que estaba en este escalón con los ojos mirando hacia arriba. La misma. Siempre la misma. El palacio buscó la grieta y encontró una superficie entera, sin juntura donde entrar.
 
-Lua vio a su hermana de cerca por primera vez.
 
 ---
 
-La vio de cerca por primera vez.
+Lua vio a su hermana de cerca por primera vez.
 
 De cerca era diferente a como la había visto desde arriba: podía ver los detalles que la distancia había suavizado. La manera exacta en que la piedra había capturado cada pliegue de su ropa, cada mechón de su cabello castaño, cada línea de sus manos con los dedos ligeramente curvados en la forma de sostener a alguien que ya no estaba ahí para ser sostenido.
 
