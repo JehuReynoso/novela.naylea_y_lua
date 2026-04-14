@@ -9,17 +9,19 @@ Lua los miró desde arriba.
 
 Cinco escalones de piedra oscura entre ella y Naylea. Una distancia que en cualquier otro lugar del mundo no significaría nada. Aquí contenía todo.
 
-Lua se giró.
+Lua miró los escalones.
 
-No de manera dramática. Con la misma naturalidad con que había tomado todas las decisiones importantes en este viaje: como algo que simplemente tenía sentido dado lo que sabía. En el jardín había entendido la lógica del lugar. La regla no era solo *no mires atrás* como instrucción física. Era algo más profundo: no busques el antes. No mires hacia donde viniste. Mira solo hacia donde vas.
+Cinco. Entre ella y Naylea había cinco escalones de piedra oscura.
 
-Y Lua iba hacia Naylea.
+Lua había bajado escaleras así toda su vida. Las de la casa, las del mercado, las del sótano donde guardaban las legumbres. Cuando eran escaleras normales las bajaba de frente, sin pensarlo. Pero cuando eran escaleras que daban miedo — escaleras muy empinadas, escaleras oscuras, escaleras donde no sabías bien dónde ponías el pie — su mamá siempre le había dicho lo mismo: *de espaldas, Lua. Te das vuelta y pones los pies uno por uno. Así no te caes.*
 
-Así que puso los talones en el borde del primer escalón y empezó a bajar de espaldas, mirando hacia arriba, hacia el nivel donde estaba el jardín, hacia la claridad que ya empezaba a diluirse con el frío profundo del palacio.
+Estas escaleras daban miedo.
 
-Hacia donde había venido.
+Así que Lua se dio vuelta, puso los talones en el borde del primer escalón, y empezó a bajar de espaldas. Con las manos rozando las paredes a los lados para mantener el equilibrio. Con los pies buscando el borde del peldaño siguiente antes de confiarle el peso.
 
-Hacia adelante.
+Despacio. Con cuidado.
+
+Como le habían enseñado.
 
 ---
 
@@ -93,21 +95,23 @@ Lua lo sabía sin mirar.
 
 Se quedó quieta un momento.
 
-Uno solo.
+Naylea estaba a su derecha. Lo sabía sin mirar.
 
-Porque sabía lo que significaba girar. Lo que el palacio había hecho con todos los que habían girado en este lugar, con todos esos adultos de todas esas épocas cuyos ojos de piedra miraban hacia atrás en los corredores de abajo. Sabía que girar era exactamente lo que la regla prohibía. Sabía que la advertencia tallada por docenas de manos en la pared de la entrada había sido escrita precisamente para este momento.
+Giró.
 
-Lo sabía.
+No pensó en la advertencia tallada en las paredes de la entrada. No pensó en los ojos de piedra de los corredores inferiores mirando hacia atrás. No pensó en nada de eso porque Naylea estaba a su derecha y el único pensamiento que cabía era ese.
 
-Y giró.
+El palacio lo sintió en el momento en que giró. Lua lo sintió también: algo en el aire del escalón que se tensó, ese frío que ya conocía pero que ahora tenía una intención diferente, una dirección. Buscaba algo. Buscaba el punto de apoyo que había encontrado en todos los que habían llegado hasta aquí y girado y se habían quedado.
 
-No porque lo ignorara. Porque Naylea estaba a su derecha y no había otra manera de llegar a ella.
+El lugar donde vive el duelo. La comparación entre lo que era antes y lo que es ahora. La grieta que abre la distancia entre Naylea y la-Naylea-que-era, el peso de esa pérdida, la imposibilidad de aceptar que son la misma.
 
-Porque algunas reglas existen para protegerte y otras existen para probarte y la diferencia entre las dos solo se entiende cuando ya estás en el momento donde tienes que elegir cuál es cuál.
+El frío lo buscó en Lua.
 
-Porque Naylea era Naylea.
+Y no lo encontró.
 
-Y eso era suficiente.
+No porque Lua lo resistiera. No porque lo bloqueara con ningún esfuerzo. Sino porque para ella no existía esa distancia que buscar. No había una Naylea-de-antes y una Naylea-de-ahora. Había Naylea: la que le partía el pan, la que la cargaba en la espalda, la que apretaba su mano, la que estaba en este escalón con los ojos mirando hacia arriba. La misma. Siempre la misma. El palacio buscó la grieta y encontró una superficie entera, sin juntura donde entrar.
+
+Lua vio a su hermana de cerca por primera vez.
 
 ---
 
@@ -171,35 +175,13 @@ No porque fuera valiente. Sino porque soltar a Naylea simplemente no era una opc
 
 El frío llegó al pecho.
 
-Y fue ahí, en ese momento exacto, donde las tres entidades hablaron.
-
-No como voces del palacio. Como algo completamente diferente: más quieto, más profundo, llegando no por los oídos sino por algún lugar más interior que los oídos, por el mismo lugar donde viven las cosas que se saben antes de poder nombrarlas.
-
-El pájaro habló primero.
-
-*Llevamos siglos esperando a alguien que no viniera a recuperar lo que ya no es.. el apego era su perdición*
-
-La fuente después.
-
-*Todos los que fallaron amaban de verdad. Pero amaban mirando hacia atrás. Esta es la primera vez que vemos amor que mira hacia adelante aunque cueste lo mismo.*
-
-Y la flor, con esa voz suya que no era voz sino algo anterior a la voz:
-
-*El amor que no ha aprendido todavía que puede perder es el único que no puede ser vencido por la amenaza de perder. Lo hemos sabido siempre. Nunca lo habíamos visto.*
-
-El frío del palacio llegó al corazón de Lua.
-
 Y encontró algo que no esperaba.
 
-No resistencia. No fuerza. Calor. Un calor del tamaño exacto de una niña de cinco años, que no era especialmente grande pero que era completamente real y completamente constante y que existía no porque alguien lo hubiera generado con esfuerzo sino porque era simplemente lo que Lua era.
+No resistencia. No fuerza. Calor. Un calor del tamaño exacto de una niña de cinco años, que no era especialmente grande pero que era completamente real y completamente constante. El palacio llevaba siglos midiendo el punto donde el frío alcanza el centro de las personas y las personas ceden. Ese punto existía en todos los que habían llegado hasta aquí — en los reyes y los sabios y los que habían cruzado mares — porque todos habían aprendido ya a amar con la memoria de las pérdidas guardada en algún lugar adentro, y esa memoria era exactamente lo que el frío necesitaba para encontrar el camino.
 
-El palacio no supo qué hacer con eso.
+Lua no tenía esa memoria todavía.
 
-Porque llevaba siglos midiendo el punto donde el frío alcanza el centro de las personas y las personas ceden. Y ese punto existía en todas las personas que habían llegado hasta aquí porque todas habían aprendido ya a amar con reservas, a amar midiendo, a amar con la memoria de las pérdidas guardada en algún lugar que modificaba la manera en que el amor salía.
-
-Lua no había aprendido eso todavía.
-
-Y ese amor que todavía no sabe que el mundo puede quitarte lo que amas, que por eso da todo sin guardar nada, era exactamente lo único que el frío no podía alcanzar.
+No porque fuera más pura ni más valiente. Sino porque tenía cinco años y cinco años no son suficientes para aprender que puedes perder lo que amas. Y ese amor que todavía no sabe que el mundo puede quitarte lo que más quieres, que por eso da todo sin guardar nada para el momento en que necesites recuperarte, era exactamente lo único que el frío no podía alcanzar.
 
 Porque para alcanzar el centro de algo hay que saber dónde está el centro.
 
@@ -277,7 +259,7 @@ Naylea parpadeó.
 
 —¿De espaldas?
 
-—Para no mirar hacia atrás. —Lua lo dijo como si fuera la cosa más obvia del mundo. —Si iba a buscarte tenía que mirar hacia ti. Y tú estabas abajo. Así que bajé mirando hacia abajo.
+—Las escaleras daban miedo —dijo Lua. Con la misma naturalidad con que habría explicado cualquier otra cosa evidente.
 
 Naylea la miró.
 

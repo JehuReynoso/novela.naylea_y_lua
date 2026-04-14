@@ -101,235 +101,67 @@ Sin Naylea.
 
 Con cinco años y todo lo que eso significa y todo lo que no significa y todo lo que el camino hasta aquí había hecho con ella, que era lo mismo que hacerse más pequeña y más grande al mismo tiempo, que era lo que le había pasado a Lua desde que su papá salió por la puerta con la mochila al hombro.
 
-El pájaro habló.
+El pájaro la vio de pie en el centro del jardín y no dijo nada.
 
-El sonido llegó sin mecanismo visible, sin que abriera el pico, sin nada que preparara para recibirlo. Simplemente estaba, completo, en el espacio entre ellos.
+Tampoco la fuente. Tampoco la flor.
 
-—Has llegado.
+Los tres simplemente estaban ahí — el pájaro en su rama con el plumaje cambiando, la fuente con sus colores emergiendo desde adentro, la flor blanca que no se movía aunque no hubiera viento — y la miraban con una atención que no tenía nada de evaluación y todo de algo que Lua no supo nombrar pero que el cuerpo reconoció de todas formas. La manera en que miran las cosas que han esperado mucho tiempo y que acaban de ver llegar lo que esperaban.
 
-Lua lo miró.
+Lua los miró de vuelta.
 
-—Sí —dijo.
+Luego miró el jardín. La hierba tibia. Los árboles con la corteza que brillaba. Las flores de colores que no tenían nombre. Todo esto existía aquí, en el último piso de un palacio hecho de piedra y frío y oscuridad, como si el jardín y el palacio pertenecieran a dos lógicas distintas y ninguna de las dos necesitara explicar la otra.
 
-La fuente habló después.
+Se preguntó si alguien más había llegado hasta aquí.
 
-Emergiendo desde el agua de la misma manera en que emergían los colores: desde adentro, desde el fondo, con esa calidad de algo que viene de muy lejos aunque esté aquí.
+Debían haberlo hecho. Alguien debía haber llegado hasta el último escalón, haber cruzado ese umbral, haber visto la claridad reemplazar la oscuridad y haber olido la tierra mojada. Debían haber llegado, haberse arrodillado en la hierba tibia, haber mirado al pájaro y a la fuente y a la flor.
 
-—Pero no intacta.
+Y luego haberse ido de vuelta.
 
-—No —dijo Lua. Y no lo dijo con vergüenza ni con disculpa. Lo dijo como lo que era: un dato. Un dato sobre el estado de las cosas. —Dejé a Mila en el séptimo nivel. Y a mis padres en el quinto. Y a Naylea en el escalón de abajo.
+Sin poder hacer lo que necesitaban hacer.
 
-La flor habló sin moverse. Sin que ningún pétalo cambiara ni se inclinara ni hiciera ninguna cosa que los pétalos hacen cuando algo los afecta.
+Lua miró hacia las escaleras desde donde había venido. Hacia abajo. Hacia donde estaba Naylea, en el vigésimo tercer escalón, con los ojos de piedra mirando hacia arriba.
 
-—Y sin embargo llegaste.
+Hacia acá.
 
-—Sí.
+—Tengo que bajar —dijo. No a los tres. Solo en voz alta, para que la frase existiera afuera además de adentro.
 
-—¿Por qué?
+El pájaro no respondió. La fuente siguió con sus colores. La flor no se movió.
 
-Lua miró a la flor. Luego al pájaro. Luego a la fuente con sus mil colores emergiendo desde adentro. Y luego al espacio entre los tres, ese espacio donde estaba ella, que era el centro de algo que no terminaba de entender completamente pero que podía sentir con esa claridad con que se sienten las cosas que son más grandes que tú.
+Pero algo en el jardín cambió de textura cuando Lua dijo esas palabras. No de manera visible. De la manera en que cambia la temperatura del aire antes de llover, antes de que haya ninguna señal que el ojo pueda nombrar: algo que el cuerpo sabe antes de que la mente lo procese.
 
-No se sentó esta vez.
+Lua bajó la vista a sus manos.
 
-Se quedó de pie.
-
-Porque esta vez no era una conversación donde necesitaba la hierba en las manos para confirmar que era real. Esta era una conversación donde necesitaba estar completamente de pie, completamente presente, sin nada que la sostuviera excepto ella misma.
-
-—Vine porque Naylea fue —dijo. —Y porque no podía dejarla ir sola.
-
-El pájaro inclinó la cabeza.
-
-Era el mismo gesto que había hecho antes, completamente humano en un ser que no era humano, pero esta vez Lua lo reconoció como lo que era: no curiosidad sino reconocimiento. Como cuando ves a alguien que esperabas y tu cara hace algo antes de que tu mente lo procese.
-
-—Todos los que vinieron antes —dijo el pájaro— también vinieron por alguien.
-
-—Lo sé —dijo Lua.
-
-—¿En qué eres diferente?
-
-Lua pensó en eso.
-
-No de manera apresurada, no buscando la respuesta que sonara correcta. Con esa concentración suya de cuando algo importaba de verdad, esa concentración que los adultos a veces confundían con terquedad porque duraba más de lo que esperaban.
-
-—Ellos vinieron a recuperar —dijo al fin. —Yo vine a no dejar sola a Naylea. —Una pausa. —Son cosas distintas.
-
-—¿En qué? —dijo la fuente.
-
-—Recuperar necesita que lo que buscas vuelva a ser lo que era —dijo Lua. —Necesita el antes. Y cuando el palacio les mostraba el antes, el antes se volvía más importante que el ahora, y voltear era lo único que tenían sentido.
-
-—¿Y tú? —dijo la flor.
-
-—Yo no necesito el antes. —Lua miró hacia abajo, hacia el escalón que había dejado atrás, hacia donde estaba Naylea aunque ya no pudiera verla desde aquí. —Naylea no es el antes. Naylea es ahora mismo. Está en el escalón de abajo ahora mismo. Y si volteo para alcanzarla me quedo yo también y entonces las dos estamos solas.
-
-La fuente dejó de producir colores durante un instante.
-
-Solo un instante. Pero fue visible: el agua se quedó completamente quieta, sin el movimiento de los colores desde adentro, como si la fuente estuviera usando toda su atención para algo que no era producir colores.
-
-—¿La amas? —dijo el pájaro.
-
-—Sí —dijo Lua.
-
-—¿Por qué?
-
-Lua lo miró directamente.
-
-—Porque es Naylea —dijo.
-
-—Eso no es una razón —dijo el pájaro.
-
-Lua frunció el ceño. Ese ceño específico suyo de cuando algo no le parece justo o no le parece correcto o las dos cosas al mismo tiempo.
-
-—Sí lo es —dijo, con esa firmeza suya de las cosas que no están abiertas a revisión. —Cuando alguien es alguien para ti de verdad, no necesitas una razón separada. Ella es la razón. Así funciona.
-
-El jardín quedó en silencio.
-
-No el silencio del palacio, ese silencio que absorbía y pesaba. El silencio de tres cosas muy grandes frente a algo muy pequeño, tomándose el tiempo que requiere encontrar la respuesta correcta a algo que no habían escuchado formulado exactamente de esa manera en todos los siglos que llevaban en este jardín.
-
-La fuente recuperó sus colores, pero más despacio que antes. El pájaro dejó de inclinar la cabeza. La flor siguió siendo blanca.
-
-—Cuéntanos de Naylea —dijo la fuente.
-
-Y Lua habló.
-
-No con el orden de alguien que ha preparado lo que va a decir. Con el orden de alguien que deja que las cosas lleguen en el orden en que son importantes.
-
-Habló de Naylea aprendiendo a encender el fuego con las manos temblorosas. De Naylea partiéndole el pan con la parte más grande siempre para ella sin que se lo pidiera. De Naylea cargándola en la espalda con las piernas temblando porque no había otra opción y dando un paso más de todas formas. De Naylea diciéndole la verdad cuando la verdad era lo que necesitaba y mintiéndole cuando la verdad habría sido demasiado pesada. De Naylea apretando su mano en los momentos exactos en que necesitaba sentir que alguien la apretaba.
-
-De Naylea convirtiéndose en piedra en el vigésimo tercer escalón con los ojos mirando hacia adelante y ligeramente hacia arriba.
-
-Hacia donde Lua necesitaba llegar.
-
-Cuando terminó, el jardín estaba completamente quieto.
-
-Los tres la miraban con esa atención de siglos, esa atención que no es simple curiosidad sino el resultado de haber visto demasiadas cosas durante demasiado tiempo y encontrar finalmente algo que no habían visto.
-
-Lua los miró también. Al pájaro, a la fuente, a la flor. Uno por uno, con la atención directa que tenía cuando algo le importaba.
-
-—¿Ustedes pueden irse? —preguntó.
-
-El pájaro inclinó levemente la cabeza. La fuente siguió con sus colores. La flor no se movió.
-
-—¿De aquí? —dijo el pájaro al fin.
-
-—Sí. ¿Pueden salir?
-
-Hubo una pausa que no era el silencio de quien no sabe la respuesta sino el silencio de quien está decidiendo cuánto de la respuesta decir.
-
-—Estamos donde estamos —dijo el pájaro.
-
-—Eso no responde la pregunta —dijo Lua.
-
-—No —concordó el pájaro. Y no añadió nada más.
-
-Lua los miró un momento más. Al pájaro posado en su rama sin origen, a la fuente con su agua de colores, a la flor blanca que no necesitaba tierra para crecer. Tres cosas en un jardín que no tendría que existir en el piso más alto de un palacio hecho de piedra y hielo, esperando que alguien llegara con algo digno de su atención.
-
-No supo si eran guardianes del palacio o si el palacio los guardaba a ellos. Y tuvo la sensación, clara y un poco incómoda, de que esa pregunta iba a quedarse sin respuesta para siempre y que quizás era mejor así.
-
-—¿Qué necesitas? —dijo el pájaro.
-
-Era la primera vez que alguno de los tres hacía esa pregunta. No *qué quieres*, no *por qué viniste*. *Qué necesitas*.
-
-Lua lo pensó con toda la seriedad de que era capaz.
-
-—Necesito que Naylea vuelva —dijo. —Y mis padres. —Una pausa. —Y saber cómo hacer eso sin voltear, porque si volteo me quedo yo también y entonces no sirve de nada haber llegado aquí.
-
-Los tres guardaron silencio.
-
-La fuente producía sus colores. El pájaro cambiaba de plumaje. La flor era blanca.
-
-Y Lua esperó.
-
-Con la paciencia que había aprendido en el camino: que algunas cosas llegan cuando llegan y apresurarse no las hace llegar antes.
-
-Fue la flor quien habló primero, y cuando lo hizo sus pétalos se movieron por primera vez desde que Lua había llegado. No con el viento, porque no había viento. Con algo propio, con algo que venía de adentro de la flor misma, ese movimiento mínimo de lo que respira aunque no lo parezca.
-
-—El hechizo del palacio —dijo la flor— tiene una sola condición para romperse. No se rompe desde arriba. Se rompe desde abajo.
-
-Lua frunció el ceño.
-
-—¿Qué significa eso?
-
-—Que lo que puede liberar a Naylea —dijo la fuente— no está aquí. Está en el escalón donde ella está.
-
-—¿Cómo?
-
-El pájaro habló.
-
-—Cuando voltearon —dijo— buscaron algo que estaba atrás. El hechizo los tomó porque miraron en la dirección equivocada. —Una pausa. —La única cosa que el hechizo no puede tomar es lo que mira hacia adelante. Lo que no busca el antes sino que elige el ahora.
-
-Lua los miró.
-
-—¿Y eso qué significa para Naylea?
-
-—Que si alguien llega a ella —dijo la flor— no para recuperarla. No para alcanzar lo que era. Sino solo para no dejarla sola. Solo con eso. Sin pedir nada a cambio. Sin esperar que vuelva. Sin necesitar el antes.
-
-Lua comprendió.
-
-Fue un entendimiento que no llegó como información sino como reconocimiento: como cuando encuentras algo que ya sabías pero que no sabías que sabías.
-
-Bajó la vista a sus manos.
-
-Las manos que habían sostenido a Mila durante semanas. Las manos que habían apretado las de Naylea en el bosque y en el palacio. Las manos que habían soltado a Mila para no soltar a Naylea.
+Las manos que habían sostenido a Mila durante semanas. Las manos que habían apretado las de Naylea en el bosque y en el palacio y en cada momento del camino en que apretar era lo único que podía hacerse. Las manos que habían soltado a Mila en el séptimo nivel para poder llegar hasta aquí.
 
 Las manos que iban a bajar esas escaleras.
 
-—¿Y si tengo que girar para llegar a ella? —preguntó Lua.
+Pensó en Naylea.
 
-El pájaro no respondió de inmediato.
+No en la Naylea de piedra del escalón de abajo — esa distinción no existía para Lua de la manera en que existe para los adultos, que cuando ven algo cambiado empiezan inmediatamente a medir la distancia entre lo que es ahora y lo que era antes. Para Lua no había distancia que medir. Naylea era Naylea era Naylea: la misma que encendía el fuego con las manos temblorosas, la que partía el pan con la mitad más grande siempre para ella, la que la cargaba en la espalda cuando las piernas cedían y daba un paso más de todas formas. La misma que apretaba su mano en los momentos exactos. La que se había convertido en piedra en el vigésimo tercer escalón con los ojos mirando hacia arriba.
 
-Luego:
+Hacia acá.
 
-—La regla no es sobre la dirección del cuerpo —dijo—. Es sobre la dirección del deseo. Voltear buscando el antes es lo que toma el hechizo. Girar hacia alguien que está ahora mismo, sin pedir que sea lo que fue, sin necesitar que vuelva a ser nada... eso es diferente.
+Esa Naylea. La única que existía. La de siempre y la de ahora, que eran la misma.
 
-Lua lo miró.
+Lua se giró hacia las escaleras y empezó a bajar.
 
-—¿Cómo de diferente?
+---
 
-—Toda la diferencia —dijo la flor.
+El jardín no dijo nada cuando se fue.
 
-—¿Y mis padres? —dijo.
+El pájaro la observó desde su rama hasta que desapareció en la oscuridad del palacio. La fuente siguió produciendo sus colores. La flor siguió siendo blanca.
 
-—Si el hechizo se rompe —dijo el pájaro— se rompe para todos.
+Y los tres se quedaron en el silencio del jardín con algo que llevaban siglos sin sentir: la certeza de que lo que habían visto era diferente a todo lo que habían visto antes.
 
-—¿Por qué?
+No porque Lua fuera más valiente.
 
-—Porque todos están aquí por la misma condición —dijo la fuente. —Y la condición no se rompe para uno solo. Se rompe para todos o no se rompe para nadie.
+No porque su amor fuera más puro en ningún sentido que pudiera medirse.
 
-Lua asintió.
+Sino porque había bajado esas escaleras sin necesitar que Naylea fuera de vuelta lo que era. Sin la distancia entre el antes y el ahora. Sin el duelo que el palacio llevaba siglos aprendiendo a explotar.
 
-Luego miró el jardín una vez más.
+Había bajado hacia alguien que para ella nunca había dejado de ser exactamente quien era.
 
-La hierba tibia. Los árboles con la corteza que brillaba. Las flores de colores sin nombre. La fuente con sus mil colores. La flor blanca que contenía todo.
-
-Todo esto había estado aquí siempre. Esperando. No a alguien fuerte. No a alguien valiente de la manera en que los cuentos describen la valentía. Esperando a alguien que llegara sin necesitar el antes.
-
-Y había llegado una niña de cinco años con las botas llenas de frío del bosque y las manos vacías y sin su muñeca y sin su hermana.
-
-Lua se giró hacia las escaleras.
-
-No corriendo. Con pasos regulares, del mismo tamaño que todos los pasos del camino hasta aquí.
-
-—Lua —dijo el pájaro, desde atrás.
-
-Ella se detuvo. Sin voltear.
-
-—¿Sí?
-
-—Cuando llegues a ella —dijo el pájaro— no le pidas que vuelva.
-
-Lua asintió, sin girarse.
-
-—Lo sé —dijo.
-
-—¿Lo sabes?
-
-—Sí. —Una pausa. —No voy a pedirle que vuelva. Voy a decirle que no la dejo sola.
-
-Silencio.
-
-Y luego, desde la fuente, algo que no era exactamente una palabra pero que Lua sintió en el pecho de la misma manera en que se siente el calor cuando llevas mucho tiempo con frío:
-
-Aprobación.
+Y eso era lo único que el palacio no había visto venir en todos sus siglos.
 
 Lua bajó el primer escalón.
 
@@ -365,19 +197,22 @@ Sin voltear.
 *y perdido todo*
 *y de todas formas seguido.*
 
-*Ninguno había dicho*
-*lo que dijo una niña de cinco años*
-*de pie en la hierba tibia*
-*con las manos vacías*
-*y los ojos mirando directo:*
+*Ninguno había bajado esas escaleras*
+*sin necesitar que quien amaban*
+*volviera a ser lo que era.*
 
-*Cuando alguien es alguien para ti de verdad,*
-*no necesitas una razón separada.*
-*Él es la razón.*
-*Así funciona.*
+*Todos llevaban el antes consigo.*
+*Y el palacio sabía exactamente*
+*dónde encontrarlo.*
 
-*La grandeza del universo*
-*no supo qué hacer con eso.*
+*Y entonces llegó una niña de cinco años*
+*que miró el jardín*
+*y miró las escaleras*
+*y bajó.*
 
-*Y decidió*
-*que era suficiente.*
+*Sin preguntar cómo.*
+*Sin que nadie le dijera qué hacer.*
+*Porque Naylea estaba abajo*
+*y eso era suficiente.*
+*Y siempre había sido suficiente.*
+*Y nunca había necesitado ser otra cosa.*
