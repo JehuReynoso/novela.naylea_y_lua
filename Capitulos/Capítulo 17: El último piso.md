@@ -101,35 +101,29 @@ Sin Naylea.
 
 Con cinco años y todo lo que eso significa y todo lo que no significa y todo lo que el camino hasta aquí había hecho con ella, que era lo mismo que hacerse más pequeña y más grande al mismo tiempo, que era lo que le había pasado a Lua desde que su papá salió por la puerta con la mochila al hombro.
 
-El pájaro la vio de pie en el centro del jardín y no dijo nada.
+El pájaro estaba en su rama. La fuente producía sus colores. La flor era blanca.
 
-Tampoco la fuente. Tampoco la flor.
+Los tres la miraban en silencio, con una atención que Lua sintió en la piel de la misma manera en que se siente cuando alguien lleva mucho tiempo esperando algo y de pronto lo ve llegar. No la miraban como miran las cosas que observan. La miraban como miran las cosas que esperan. Como si todo lo que había en ese jardín — la hierba tibia, los árboles con la corteza brillante, las flores de colores sin nombre, la fuente con sus mil colores, la flor blanca que no se movía — hubiera existido exactamente para este momento. Para cuando alguien llegara hasta aquí.
 
-Los tres simplemente estaban ahí — el pájaro en su rama con el plumaje cambiando, la fuente con sus colores emergiendo desde adentro, la flor blanca que no se movía aunque no hubiera viento — y la miraban con una atención que no tenía nada de evaluación y todo de algo que Lua no supo nombrar pero que el cuerpo reconoció de todas formas. La manera en que miran las cosas que han esperado mucho tiempo y que acaban de ver llegar lo que esperaban.
+Y alguien había llegado.
 
-Lua los miró de vuelta.
+Lua los miró.
 
-Luego miró el jardín. La hierba tibia. Los árboles con la corteza que brillaba. Las flores de colores que no tenían nombre. Todo esto existía aquí, en el último piso de un palacio hecho de piedra y frío y oscuridad, como si el jardín y el palacio pertenecieran a dos lógicas distintas y ninguna de las dos necesitara explicar la otra.
+Luego miró el jardín. Todo esto existía aquí, en el último piso de un palacio hecho de piedra y frío y oscuridad, como si el jardín y el palacio pertenecieran a dos lógicas distintas y ninguna de las dos necesitara explicar la otra.
 
 Se preguntó si alguien más había llegado hasta aquí.
 
-Debían haberlo hecho. Alguien debía haber llegado hasta el último escalón, haber cruzado ese umbral, haber visto la claridad reemplazar la oscuridad y haber olido la tierra mojada. Debían haber llegado, haberse arrodillado en la hierba tibia, haber mirado al pájaro y a la fuente y a la flor.
+Tenía que haber sido así. El palacio llevaba siglos tomando personas — todas esas estatuas en todos esos corredores, todas esas épocas distintas que Lua había visto en la ropa y en los cortes y en las maneras de estar de pie — y si había personas que habían llegado hasta aquí, algunas de ellas debían haber subido lo suficiente para cruzar ese umbral, para ver la claridad, para arrodillarse en la hierba tibia y mirar al pájaro y a la fuente y a la flor.
 
-Y luego haberse ido de vuelta.
+Y debían haber pedido algo.
 
-Sin poder hacer lo que necesitaban hacer.
+Eso era lo que hacían las personas cuando llegaban hasta el final de algo: pedían. Pedían que volviera lo que se había ido. Pedían el antes. Lo entendió con esa claridad sencilla que tenía para las cosas que son completamente obvias si no las complicas.
 
 Lua miró hacia las escaleras desde donde había venido. Hacia abajo. Hacia donde estaba Naylea, en el vigésimo tercer escalón, con los ojos de piedra mirando hacia arriba.
 
 Hacia acá.
 
-—Tengo que bajar —dijo. No a los tres. Solo en voz alta, para que la frase existiera afuera además de adentro.
-
-El pájaro no respondió. La fuente siguió con sus colores. La flor no se movió.
-
-Pero algo en el jardín cambió de textura cuando Lua dijo esas palabras. No de manera visible. De la manera en que cambia la temperatura del aire antes de llover, antes de que haya ninguna señal que el ojo pueda nombrar: algo que el cuerpo sabe antes de que la mente lo procese.
-
-Lua bajó la vista a sus manos.
+Bajó la vista a sus manos.
 
 Las manos que habían sostenido a Mila durante semanas. Las manos que habían apretado las de Naylea en el bosque y en el palacio y en cada momento del camino en que apretar era lo único que podía hacerse. Las manos que habían soltado a Mila en el séptimo nivel para poder llegar hasta aquí.
 
@@ -143,25 +137,29 @@ Hacia acá.
 
 Esa Naylea. La única que existía. La de siempre y la de ahora, que eran la misma.
 
-Lua se giró hacia las escaleras y empezó a bajar.
+*No te dejo sola*, pensó. No a las entidades. Solo para sí misma, en ese lugar interior donde viven las certezas que no necesitan ser dichas en voz alta para ser completamente reales.
+
+*No te dejo sola.*
+
+Y se dio vuelta hacia las escaleras y empezó a bajar.
 
 ---
 
-El jardín no dijo nada cuando se fue.
+El pájaro no había visto eso en eones.
 
-El pájaro la observó desde su rama hasta que desapareció en la oscuridad del palacio. La fuente siguió produciendo sus colores. La flor siguió siendo blanca.
+Que alguien llegara, mirara el jardín, y se fuera sin pedir nada.
 
-Y los tres se quedaron en el silencio del jardín con algo que llevaban siglos sin sentir: la certeza de que lo que habían visto era diferente a todo lo que habían visto antes.
+La fuente dejó de producir colores durante un instante que no tenía duración medible, el agua completamente quieta, como si algo muy antiguo y muy seguro de sí mismo acabara de encontrar algo que no esperaba encontrar. La flor no se movió — la flor nunca se movía — pero algo en la calidad de su blancura cambió de manera que el pájaro, que la había mirado durante eones, nunca había visto cambiar.
 
-No porque Lua fuera más valiente.
+Los tres se quedaron en el silencio del jardín.
 
-No porque su amor fuera más puro en ningún sentido que pudiera medirse.
+Mirando las escaleras por las que había desaparecido una niña de cinco años que había llegado hasta el último piso del palacio, al jardín donde todo podía pedirse, y había bajado de vuelta sin pedir nada.
 
-Sino porque había bajado esas escaleras sin necesitar que Naylea fuera de vuelta lo que era. Sin la distancia entre el antes y el ahora. Sin el duelo que el palacio llevaba siglos aprendiendo a explotar.
+Porque Naylea estaba abajo.
 
-Había bajado hacia alguien que para ella nunca había dejado de ser exactamente quien era.
+Y eso era suficiente.
 
-Y eso era lo único que el palacio no había visto venir en todos sus siglos.
+Y eso — eso — era lo único que el palacio no había visto venir en todos sus siglos.
 
 Lua bajó el primer escalón.
 

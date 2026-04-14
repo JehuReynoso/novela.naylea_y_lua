@@ -189,6 +189,14 @@ Y el centro de Lua era exactamente esto.
 
 Sostener a su hermana.
 
+Desde el jardín del último piso, donde el pájaro seguía en su rama y la fuente seguía con sus colores y la flor seguía siendo blanca, llegó algo que no era sonido pero que Lua sintió de todas formas en el mismo lugar donde se sienten las cosas que son más grandes que tú. Tres presencias que llevaban eones viendo llegar a personas con el peso de sus pérdidas, que habían esperado durante todo ese tiempo a alguien que llegara sin ese peso.
+
+Y que ahora, por primera vez, no tenían palabras para lo que estaban viendo.
+
+Solo eso. Solo el reconocimiento de que esto no lo habían visto nunca.
+
+Y que era suficiente.
+
 ---
 
 La grieta llegó sin aviso.
